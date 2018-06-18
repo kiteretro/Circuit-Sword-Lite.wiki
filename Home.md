@@ -2,7 +2,7 @@
 
 Currently this is a work in progress and content will be added over time. See the navigation bar on the right hand side for the available pages.
 
-# Completed
+## End result
 
 _Completed front_
 [[images/CSL/CSL_GB_FRONT.jpg]]
