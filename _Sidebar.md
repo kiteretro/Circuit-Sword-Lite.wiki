@@ -13,6 +13,6 @@
 * Circuit Sword Lite V1.xA
 ## Build Guides
 ### Electronics Setup
-* [Circuit Sword Lite Electronics Setup](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite---Electronics-Guide)
+* [Circuit Sword Lite Electronics Setup](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-Electronics-Guide)
 ### Case Modding
 * [Original Guide (CSO)](https://github.com/kiteretro/Circuit-Sword/wiki/Original-Case-Mod-Guide)
