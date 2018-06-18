@@ -93,13 +93,13 @@ _View of top GPIO pins_
 _View of top GPIO pins_
 [[images/CSL/CSL_GPIO_2.jpg]]
 
-8. Connect up the LCD
+8. Apply kapton tape to these exposed pins (to prevent shorts to the LCD side)
 
-9. Flash the SD card image (TODO: add link to software)
+9. Connect up the LCD
 
-10. Insert SD card and power on
+10. Flash the SD card image (TODO: add link to software) and insert SD card and power on
 
-11. At this point, it should boot!
+11. At this point, it should boot! Run the tester mode (TODO: link here) to check everything is configured correctly.
 
 ## 4. Soldering the back board
 
