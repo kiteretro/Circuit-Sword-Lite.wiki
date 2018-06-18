@@ -57,14 +57,35 @@ _Finished USB connector_
 
 The Circuit Sword Lite requires that the Raspberry Pi Zero or Zero W be soldered onto the board using it's GPIO pins. The Pi must be soldered upside down, so that when complete you are able to see the bottom side of the Pi.
 
-_Left side view_
+The easiest way to complete this is to follow the steps below:
+
+1. Using the included GPIO headers, break them into two rows of 20 pins (they are shipped as one long row of 40 pins)
+2. With the Pi correct way up (so that you can see the USB/HDMI/SD/CPU/etc) place the GPIO headers in with the LONGER SIDE pins going into the holes. The effect we are going for is that the GPIO pins sticking UP from the CPU side of the Pi are as short as possible, so we do this by putting the LONGER side through the holes. Do this with only ONE row first, then repeat for the second.
+
+_Longer side pins into the pi_
+(TODO: get a picture here)
+
+3. Solder the end pins, making sure that the pins are pushed in fully
+4. Solder the remaining pins
+5. Solder the second row of pins with steps 2-4
+
+_All long pins soldered_
+(TODO: get a picture here)
+
+6. The Pi can now be placed face side down into the Circuit Sword Lite. Note that the position can vary depending on how you hold it, and the best way is to squeeze where the HDMI connector is, resulting in the Pi being flat, level, and parallel with the main PCB. The following images show the result that we are after:
+
+_Right side view_
 [[images/CSL/CSL_GPIO_3.jpg]]
 
-_Right side view)
+_Left side view_
 [[images/CSL/CSL_GPIO_5.jpg]]
+
+Solder the end SINGLE pin first (so only one GPIO at each end), and double checking that it is level. If it is not, you can melt the solder and adjust slightly. Then proceed to solder the rest of the GPIO pins. The result must look neat like the following image:
 
 _Nicely soldered and small pins_
 [[images/CSL/CSL_GPIO_4.jpg]]
+
+7. The end result should look like the following:
 
 _View of top GPIO pins_
 [[images/CSL/CSL_GPIO_1.jpg]]
@@ -72,11 +93,33 @@ _View of top GPIO pins_
 _View of top GPIO pins_
 [[images/CSL/CSL_GPIO_2.jpg]]
 
+8. Connect up the LCD
 
+9. Flash the SD card image (TODO: add link to software)
 
+10. Insert SD card and power on
 
+11. At this point, it should boot!
 
+## 4. Soldering the back board
 
+The back board has the volume wheel, full sized USB port, L/R button connections, and the power switch/mode board. It requires soldering of the spacers and soldering the mode button in place.
+
+1. Break out spacers
+
+2. Place one spacer, solder one at a time
+
+3. Place other spacer, solder one at a time
+
+4. Complete!
+
+(TODO: insert image)
+
+## 5. Configuration switches and their usage:
+
+* `EXT-USB-EN` = When on, switches the Pi USB port to be connected to the FULL sized USB port on the back board. When off, the Pi USB port is connected to the internal USB sound chip.
+* `VOL-MAX-EN` (labelled as `EXT-SWITCH` on production boards) = Toggles and internal test pad (seen on top right of image) to allow things like LEDs to be wired and then allowed to be turned on/off via switch.
+* `BACKLIGHT-1` = Backlight adjustment brightness switch 1 (see table)
+* `BACKLIGHT-2` = Backlight adjustment brightness switch 2 (see table)
 
 [[images/CSL/CSL_SWITCHES.jpg]]
-
