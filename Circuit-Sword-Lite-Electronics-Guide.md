@@ -41,7 +41,7 @@ The Circuit Sword Lite uses the Pi's USB port to connect to an internal USB soun
 
 This is best done BEFORE soldering the GPIO. The steps are as follows:
 
-1. Cut the 3pin cable to length, so that you have approximately 60mm or cable.
+1. Cut the 3pin cable to length, so that you have approximately 40-60mm of cable.
 2. Strip the ends
 3. Tin the ends
 4. Tin the two USB pads with a SMALL amount of solder. Note that these pads are very small and close together, and are very easy to accidentally bridge together. If you do accidentally cause a solder bridge, simply add more fresh solder and 'wipe' it off using the side of the soldering iron in a swift but gentle motion.
