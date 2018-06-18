@@ -57,15 +57,26 @@ _Finished USB connector_
 
 The Circuit Sword Lite requires that the Raspberry Pi Zero or Zero W be soldered onto the board using it's GPIO pins. The Pi must be soldered upside down, so that when complete you are able to see the bottom side of the Pi.
 
-[[images/CSL/CSL_GPIO_1.jpg]]
-
-[[images/CSL/CSL_GPIO_2.jpg]]
-
+_Left side view_
 [[images/CSL/CSL_GPIO_3.jpg]]
 
+_Right side view)
+[[images/CSL/CSL_GPIO_5.jpg]]
+
+_Nicely soldered and small pins_
 [[images/CSL/CSL_GPIO_4.jpg]]
 
-[[images/CSL/CSL_GPIO_5.jpg]]
+_View of top GPIO pins_
+[[images/CSL/CSL_GPIO_1.jpg]]
+
+_View of top GPIO pins_
+[[images/CSL/CSL_GPIO_2.jpg]]
+
+
+
+
+
+
 
 [[images/CSL/CSL_SWITCHES.jpg]]
 
