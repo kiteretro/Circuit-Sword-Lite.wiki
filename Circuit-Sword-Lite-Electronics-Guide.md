@@ -20,6 +20,12 @@ The following would be REALLY useful to have, and I would not recommend to conti
 * Files, drills, etc
 * Sharp knife
 
+# Parts Needed
+The following are required to complete the electronics part:
+* Raspberry Pi Zero or Zero W
+* Micro SD card
+* Battery with JST PH connector
+
 # Electronics Guide
 ## 1. Basic sanity check
 
