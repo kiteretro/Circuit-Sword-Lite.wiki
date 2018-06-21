@@ -24,7 +24,11 @@ The following would be REALLY useful to have, and I would not recommend to conti
 The following are required to complete the electronics part:
 * Raspberry Pi Zero or Zero W
 * Micro SD card
-* Battery with JST PH connector
+* Battery with JST PH connector (double check pinout, needs to be the same as Adafruit)
+
+## Complete Build Parts
+* Case + buttons + membranes
+* LCD lens/glass
 
 # Electronics Guide
 ## 1. Basic sanity check
