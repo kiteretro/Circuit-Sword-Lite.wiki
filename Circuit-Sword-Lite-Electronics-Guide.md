@@ -35,27 +35,32 @@ The first thing you should do is check that the board is safe and powers up with
 1. Plug in the USB micro cable to the CS Lite board and the other end into a Computer/USB PSU/etc
 2. The 'PG' RED LED should be lit (to the right of the battery connector) which indicates that the input USB power is good
 
+_USB only_
 [[images/CSL/TEST/P_USB_ONLY.jpg]]
 
 3. Press and hold the 'power button' which is located to the RIGHT of the battery connector
 
 A lot of LEDs should come on at this point. As soon as you release the button it should all power off again.
 
+_USB and power button pressed_
 [[images/CSL/TEST/P_USB_ON.jpg]]
 
 4. Unplug USB cable, and plug in battery
 
+_Battery only_
 [[images/CSL/TEST/P_BATT_ONLY.jpg]]
 
 5. Plug in USB cable
 6. The PG and CHRG LEDs should be lit (CHRG may only light for a few minutes if the battery is full) which indicates that the battery charging chip is working ok. Note that the chip near the battery connector will get quite warm/hot when charging which is normal.
 
+_USB and battery_
 [[images/CSL/TEST/P_USB_BATT.jpg]]
 
 7. Unplug the USB cable so that you only have the battery connected.
 8. Press and hold the 'power button' which is located to the RIGHT of the battery connector. Note that the same LEDs (with the exception of the PG LED) will be lit up as in step #3
 
-[[images/CSL/TEST/P_USB_BATT.jpg]]
+_Battery only and power button pressed_
+[[images/CSL/TEST/P_BATT_ON.jpg]]
 
 Providing all the steps above have been carried out carefully and the LEDs have been noted correctly, then your CS Lite passed: USB power input, charging, running from battery, running from USB input.
 
@@ -69,17 +74,20 @@ This is best done BEFORE soldering the GPIO. The steps are as follows:
 2. Strip the ends
 3. Tin the ends
 
+_Cut, strip, and tin the wire_
 [[images/CSL/BUILD/2_pi_wire_tin.jpg]]
 
 4. Apply a small bit of kapton tape to cover the USB ground pads that are very easy to accidentally solder to
 5. Tin the two USB pads with a SMALL amount of solder. Note that these pads are very small and close together, and are very easy to accidentally bridge together. If you do accidentally cause a solder bridge, simply add more fresh solder and 'wipe' it off using the side of the soldering iron in a swift but gentle motion.
 6. Tin a ground pad
 
+_Apply kapton tape to the selected areas_
 [[images/CSL/BUILD/1_pi_kapton.jpg]]
 
 7. Solder the USB pads and wires
 8. Solder the ground pad and wire
 
+_Solder the wires as per the picture_
 [[images/CSL/BUILD/3_wire_solder.jpg]]
 
 9. (Optional) Boot the Pi WITHOUT connecting the 3pin cable to the CS Lite, with a known working piece of software (e.g. the STOCK retropie) and plug in a USB keyboard to the __Pi micro USB__ and check it still works. If it does not, you have a short and need to re-do the work. Repeat so that you can still use the on board micro USB port for devices. This proves you have no shorts on your soldering and is very likely to work.
@@ -97,10 +105,12 @@ _Longer side pins into the pi_
 
 2. Solder the end pins, making sure that the pins are pushed in fully
 
+_End pins soldered only_
 [[images/CSL/BUILD/5_header_one_solder.jpg]]
 
 3. Solder the remaining pins
 
+_Solder the pins row by row_
 [[images/CSL/BUILD/6_header_more.jpg]]
 
 _All long pins soldered_
