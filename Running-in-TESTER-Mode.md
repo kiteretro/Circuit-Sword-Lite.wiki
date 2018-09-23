@@ -1,5 +1,5 @@
 # Tester Mode
-Tester mode allows for some basic automated tests to run to show the general system state of certain devices. It is a very basic test and show the USB devices attached and presents a colour-gradient test image to highlight any LCD defects. The tester mode was more designed for the older style boards where you had to solder everything by hand, but it might still be useful here!
+Tester mode allows for some basic automated tests to run to show the general system state of certain devices. It is a very basic test and show the USB devices attached and presents a colour-gradient test image to highlight any LCD defects.
 
 ## Enabling TESTER mode
 1. Open the SD in your computer and edit 'config-cs.txt' with "NOTEPAD++" (NOT the normal notepad)
