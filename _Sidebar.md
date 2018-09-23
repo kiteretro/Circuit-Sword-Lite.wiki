@@ -1,11 +1,11 @@
 # [WIKI HOME PAGE](https://github.com/kiteretro/Circuit-Sword-Lite/wiki)
 ## Getting Started
 * [How to build - A step by step](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/How-to-Build)
-* [Known Issues](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Known-Issues)
 * [Mode Button Shortcut Keys](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Mode-Button-Shortcut-Keys)
 * [Configuration switches usage](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Configuration-Switch-Usage)
 ## Troubleshooting
 * [Running in 'TESTER' mode](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Running-in-TESTER-Mode)
+* [Known Issues](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Known-Issues)
 * [Troubleshooting (LCD/Power/USB/Software)](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Troubleshooting)
 ## Software Setup
 * [Flashing software onto the Pi Zero/W](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Flashing-Software-onto-the-Pi-Zero)
