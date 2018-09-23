@@ -1,15 +1,50 @@
-# Welcome to the Circuit-Sword-Lite wiki!
+Welcome to the Circuit-Sword-Lite wiki! This wiki provides all documentation for the Circuit Sword Lite projects. If you have a product named something else (e.g. Super AIO, SAIO, Super All in One, etc) then this isn't the wiki for you. If you have a Circuit Sword Lite then keep reading!
 
-## What is the Circuit Sword Lite?
+_PRE-ORDER SIGN UP NOTIFICATION: https://goo.gl/forms/e97uUvPOfUxPWdz82_
+
+![](https://i.imgur.com/ibdWkuw.png) Follow me on Instagram: http://instagram.com/kiteretro
+
+![](https://i.imgur.com/s4VyfJG.png) Like my work? Why not buy me a coffee: http://ko-fi.com/kiteretro
+
+# What is the Circuit Sword Lite?
+[[images/CSL/BUILD/20_complete_bottom_shell.jpg]]
 The Circuit Sword Lite is a simplified Circuit Sword that contains everything required to run a Raspberry Pi Zero or Zero W. It is the perfect item for adventurers on a budget!
 
-Currently this wiki is a work in progress and content will be added over time. See the navigation bar on the right hand side for the available pages.
+## The Circuit Sword Lite
+[[images/CSL/CSL_ACCS.jpg]]
+* Built-in Raspberry Pi Zero header
+* Built-in GPIO button controller
+* Built-in status LEDs (Power, Charging)
+* Built-in 1.5A charger and load balance chip
+* Built-in 2.4W amplifier and headphone jack
+* Built-in volume wheel
+* Built-in battery monitor
+* Built-in safe shutdown circuit
+* Built-in emergency shutdown circuit
+* Built-in full-sized USB port
+* Built-in micro USB port
+* Built-in USB audio chip
+* Built-in DPI LCD connector
 
-_Main PCB_
-[[images/CSL/CSL_MAIN_FRONT.jpg]]
+## Included Accessories
+* 320x240 LCD
+* Back board (for USB and volume wheel)
+* Power switch board
+* 8ohm 2W speaker
+* Second back board (for additional buttons)
+* Connecting wires (for speaker and additional buttons)
+* FPC cable
+* GPIO pin header
 
-_Completed front_
-[[images/CSL/CSL_GB_FRONT.jpg]]
+# Where do I get one?
+The Circuit Sword Lite is pre-order only, and the pre-order window is opened regularly. The best way to get a notification on when/where it is available is to enter your email address here: https://goo.gl/forms/e97uUvPOfUxPWdz82
 
-_Completed back_
-[[images/CSL/CSL_GB_BACK.jpg]]
+You can find more information about the previous pre-order here: https://www.sudomod.com/forum/viewtopic.php?f=38&t=6145
+
+# Build overview
+Here are the generalised steps to follow:
+
+1. [Test all electronics](#)
+2. [Make case modifications](#)
+3. [Assembly](#)
+4. Play
