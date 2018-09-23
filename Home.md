@@ -10,7 +10,7 @@ _PRE-ORDER SIGN UP NOTIFICATION: https://goo.gl/forms/e97uUvPOfUxPWdz82_
 [[images/CSL/BUILD/20_complete_bottom_shell.jpg]]
 The Circuit Sword Lite is a simplified Circuit Sword that contains everything required to run a Raspberry Pi Zero or Zero W. It is the perfect item for adventurers on a budget!
 
-By using a DPI driven LCD, the Circuit Sword Lite has crystal clear and smooth 60FPS visuals which cannot be achieved using composite or SPI methods, making the Circuit Sword Lite the best visual experience by far. A USB audio chip is used to play crystal clear sound, which combined with the perfect display technology makes for the best possible play experience by a long way compared to all alternative methods.
+By using a DPI driven LCD, the Circuit Sword Lite has crystal clear and smooth 60FPS visuals which cannot be achieved using composite or SPI methods, making the Circuit Sword Lite the best visual experience by far. A USB audio chip is used to output crystal clear high quality sound, which combined with the perfect display technology makes for the best possible play experience by a long way compared to all alternative methods.
 
 ## The Circuit Sword Lite
 [[images/CSL/CSL_ACCS.jpg]]
