@@ -156,7 +156,7 @@ _How to connect everything up_
 
 9. Flash the latest custom SD card image from the ['releases' tab](https://github.com/kiteretro/Circuit-Sword-Lite/releases) and insert SD card and power on
 
-10. At this point, it should boot! Run the tester mode (TODO: link here) to check everything is configured correctly.
+10. At this point, it should boot! Run the [tester mode](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Running-in-TESTER-Mode) to check everything is configured correctly.
 
 _LCD connected and powered on in tester mode_
 [[images/CSL/BUILD/18_test.jpg]]
