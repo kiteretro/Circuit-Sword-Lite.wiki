@@ -149,7 +149,10 @@ _Power on test_
 
 [[images/CSL/BUILD/11a_kapton.jpg]]
 
-8. Connect up the LCD
+8. Connect up the LCD and back board and power switch board. Note that the power switch board connects to the BLACK/BLUE/GREEN cable, and not the other one.
+
+_How to connect everything up_
+[[images/CSL/BUILD/17_connect.jpg]]
 
 9. Flash the latest custom SD card image from the ['releases' tab](https://github.com/kiteretro/Circuit-Sword-Lite/releases) and insert SD card and power on
 
@@ -184,9 +187,7 @@ _Repeat filling the holes_
 The power switch board only needs the mode button soldering. Depending how you are doing your build, you may want to do this before assembly or during (for example, if you are using a 3D printed power switch bracket, the instructions say to solder the pins AFTERWARDS).
 
 1. Place mode button
-
 2. Solder mode button pins
-
 3. Using side cutters, trim the legs (failure to do so will result in them touching the USB C connector when closed, causing the 'mode button to be permanently held down')
 
 [[images/CSL/BUILD/16_mode_btn.jpg]]
