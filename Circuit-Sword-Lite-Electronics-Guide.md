@@ -98,7 +98,7 @@ The Circuit Sword Lite requires that the Raspberry Pi Zero or Zero W be soldered
 
 The easiest way to complete this is to follow the steps below:
 
-1. With the Pi correct way up (so that you can see the USB/HDMI/SD/CPU/etc) place the GPIO headers in with the LONGER SIDE pins going into the holes. The effect we are going for is that the GPIO pins sticking UP from the CPU side of the Pi are as short as possible, so we do this by putting the LONGER side through the holes. Do this with only ONE row first, once complete then repeat for the second row.
+1. With the Pi correct way up (so that you can see the USB/HDMI/SD/CPU/etc) place the GPIO headers in with the LONGER SIDE pins going into the holes. The effect we are going for is that the GPIO pins sticking UP from the CPU side of the Pi are as short as possible, so we do this by putting the LONGER side through the holes.
 
 _Longer side pins into the pi_
 [[images/CSL/BUILD/4_header_place.jpg]]
