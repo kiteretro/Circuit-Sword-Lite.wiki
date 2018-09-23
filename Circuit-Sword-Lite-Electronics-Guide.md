@@ -165,14 +165,14 @@ _LCD connected and powered on in tester mode_
 
 The back board has the volume wheel, full sized USB port, L/R button connections, and the power switch/mode board. It requires soldering of the spacers and soldering the mode button in place.
 
-1. Break out spacers
+1. Break out spacers and line up so that the circled holes all line up (important as they are different sizes)
 
 _Trim off the pokey-out bits too_
 [[images/CSL/BUILD/13_bb_3.jpg]]
 
 2. Place one spacer, solder one at a time
 
-_Fill the hole with solder and melt to join them together on both sides)
+_Fill the hole with solder and melt to join them together on both sides_
 [[images/CSL/BUILD/14_bb_2.jpg]]
 
 3. Place other spacer, solder one at a time
