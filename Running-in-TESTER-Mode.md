@@ -16,3 +16,5 @@ MODE=NORMAL
 #MODE=TESTER
 #MODE=SHELL
 ```
+
+[[images/CSL/BUILD/18_test.png]]
