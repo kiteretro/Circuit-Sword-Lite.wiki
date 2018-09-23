@@ -17,4 +17,5 @@ MODE=NORMAL
 #MODE=SHELL
 ```
 
-[[images/CSL/BUILD/18_test.png]]
+_Board in Tester Mode_
+[[images/CSL/BUILD/18_test.jpg]]
