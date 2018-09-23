@@ -149,12 +149,14 @@ _Power on test_
 
 [[images/CSL/BUILD/11a_kapton.jpg]]
 
-
 8. Connect up the LCD
 
 9. Flash the latest custom SD card image from the ['releases' tab](https://github.com/kiteretro/Circuit-Sword-Lite/releases) and insert SD card and power on
 
 10. At this point, it should boot! Run the tester mode (TODO: link here) to check everything is configured correctly.
+
+_LCD connected and powered on in tester mode_
+[[images/CSL/BUILD/18_test.jpg]]
 
 ## 4. Soldering the back board
 
@@ -162,15 +164,34 @@ The back board has the volume wheel, full sized USB port, L/R button connections
 
 1. Break out spacers
 
+_Trim off the pokey-out bits too_
+[[images/CSL/BUILD/13_bb_3.jpg]]
+
 2. Place one spacer, solder one at a time
+
+_Fill the hole with solder and melt to join them together on both sides)
+[[images/CSL/BUILD/14_bb_2.jpg]]
 
 3. Place other spacer, solder one at a time
 
+_Repeat filling the holes_
+[[images/CSL/BUILD/15_bb_1.jpg]]
+
 4. Complete!
 
-(TODO: insert image)
+## 5. Power switch board
 
-## 5. Configuration switches and their usage:
+The power switch board only needs the mode button soldering. Depending how you are doing your build, you may want to do this before assembly or during (for example, if you are using a 3D printed power switch bracket, the instructions say to solder the pins AFTERWARDS).
+
+1. Place mode button
+
+2. Solder mode button pins
+
+3. Using side cutters, trim the legs (failure to do so will result in them touching the USB C connector when closed, causing the 'mode button to be permanently held down')
+
+[[images/CSL/BUILD/16_mode_btn.jpg]]
+
+## 6. Configuration switches and their usage:
 
 * `EXT-USB-EN` = When on, switches the Pi USB port to be connected to the FULL sized USB port on the back board. When off, the Pi USB port is connected to the internal USB sound chip.
 * `VOL-MAX-EN` (labelled as `EXT-SWITCH` on production boards) = Toggles and internal test pad (seen on top right of image) to allow things like LEDs to be wired and then allowed to be turned on/off via switch.
