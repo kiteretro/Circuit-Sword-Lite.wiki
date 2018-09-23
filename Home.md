@@ -44,9 +44,4 @@ The Circuit Sword Lite is pre-order only, and the pre-order window is opened reg
 You can find more information about the previous pre-order here: https://www.sudomod.com/forum/viewtopic.php?f=38&t=6145
 
 # Build overview
-Here are the generalised steps to follow:
-
-1. [Test all electronics](#)
-2. [Make case modifications](#)
-3. [Assembly](#)
-4. Play
+See the [build steps guide](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/How-to-Build) to get started with building.
