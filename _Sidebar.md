@@ -1,18 +1,18 @@
 # [WIKI HOME PAGE](https://github.com/kiteretro/Circuit-Sword-Lite/wiki)
 ## Getting Started
-* How to build - A step by step
-* Known Issues
-* Mode Button Shortcut Keys
-* Configuration switches usage
+* [How to build - A step by step](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/How-to-Build)
+* [Known Issues](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Known-Issues)
+* [Mode Button Shortcut Keys](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Mode-Button-Shortcut-Keys)
+* [Configuration switches usage](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Configuration-Switch-Usage)
 ## Troubleshooting
-* Running in 'TESTER' mode
-* Troubleshooting (LCD/Power/USB/Software)
+* [Running in 'TESTER' mode](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Running-in-TESTER-Mode)
+* [Troubleshooting (LCD/Power/USB/Software)](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Troubleshooting)
 ## Software Setup
-* Flashing software onto the Pi Zero/W
+* [Flashing software onto the Pi Zero/W](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Flashing-Software-onto-the-Pi-Zero)
 ## Hardware (PCBs)
-* Circuit Sword Lite V1.xA
+* [Circuit Sword Lite V1.3C](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-V1.3C)
 ## Build Guides
 ### Electronics Setup
 * [Circuit Sword Lite Electronics Setup](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-Electronics-Guide)
 ### Case Modding
-* [Original Guide (CSO)](https://github.com/kiteretro/Circuit-Sword/wiki/Original-Case-Mod-Guide)
+* [Original Guide (CSL)](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Original-Case-Mod-Guide)
