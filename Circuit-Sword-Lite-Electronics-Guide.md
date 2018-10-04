@@ -151,6 +151,8 @@ _Power on test_
 
 8. Connect up the LCD and back board and power switch board. Note that the power switch board connects to the BLACK/BLUE/GREEN cable, and not the other one.
 
+The thin FPC ribbon cable plugs into the connector (which has a small flap that you lift up, and it hinges backwards over the white plastic) with the BLUE side FACING UP. This means that the shiny pin side is facing the PCB. The first insert can sometimes be a little tricky, but gently feeding it in and clamping down the flap should keep it secure in the connector.
+
 _How to connect everything up_
 [[images/CSL/BUILD/17_connect.jpg]]
 
