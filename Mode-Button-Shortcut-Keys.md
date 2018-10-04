@@ -13,7 +13,6 @@ The new HUD features a number of neat features:
 * Faster update rate
 * Helpful overlay shown when MODE button is held down (showing which keys do what and including useful stats)
 * On screen keyboard (for entering wifi passwords or in menus where you need the 'ESC' key or something)
-* When analog volume is used it will pop up at the top the volume percentage when changed
 
 _Idle normal use_
 
