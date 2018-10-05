@@ -2,6 +2,9 @@
 This small guide will walk you through the basic steps of how the electronics work for the Circuit Sword Lite. The actual plastic hardware case used is pretty much open ended and entirely up to you, but there are guides on the right hand menu that will help in those areas. This section is specifically about the board and electronics.
 
 # BATTERY POLARITY WARNING
+```diff
+- PLUGGING THE BATTERY IN THE WRONG WAY ROUND WILL CAUSE THE CHARGER TO BURN OUT
+```
 The battery connector polarity is very important as cheap cables often have the incorrect pinout. BEFORE plugging in a battery, check that the RED cable meets to the "+" of the connector, and the BLACK cable meets to the "-" of the connector. Plugging a cable in with the incorrect polarity will destroy the charging part of the Circuit Sword Lite and this is not covered under the 30 day warranty.
 
 # Tools Needed
