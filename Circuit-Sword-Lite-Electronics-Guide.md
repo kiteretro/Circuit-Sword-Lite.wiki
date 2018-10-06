@@ -25,6 +25,7 @@ The following are required to complete the electronics part:
 * Raspberry Pi Zero or Zero W
 * Micro SD card
 * Battery with JST PH connector (double check pinout, needs to be the same as Adafruit)
+* Micro USB cable with [8mm long connector](https://www.aliexpress.com/item/8mm-Extra-Long-Micro-USB-Charging-Cable-For-Oukitel-K10000-K3-C8-Blackview-A7-A20-A30/32918770413.html)
 
 ## Complete Build Parts
 * Case + buttons + membranes
