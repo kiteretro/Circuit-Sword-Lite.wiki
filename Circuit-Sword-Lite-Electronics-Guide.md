@@ -66,6 +66,8 @@ _USB and battery_
 _Battery only and power button pressed_
 [[images/CSL/TEST/P_BATT_ON.jpg]]
 
+9. Connect up the LCD to the LCD connector, and using USB and/or battery (any combination), then hold the 'power button' on. The LCD should very briefly flash white and then likely hold this colour or show a dark grey. The important thing we are testing for there is that the backlight comes on. You may need to be in a darkened room to see it. If it is dim, you can use the config switches (seen at the bottom of this page or [here](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Configuration-Switch-Usage)) the make it brighter.
+
 Providing all the steps above have been carried out carefully and the LEDs have been noted correctly, then your CS Lite passed: USB power input, charging, running from battery, running from USB input.
 
 ## 2. Soldering the Pi USB pads
