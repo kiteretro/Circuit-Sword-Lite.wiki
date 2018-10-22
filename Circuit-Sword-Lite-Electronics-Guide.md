@@ -10,8 +10,7 @@ The battery connector polarity is very important as cheap cables often have the 
 # Tools Needed
 The following would be REALLY useful to have, and I would not recommend to continue without them:
 * Kapton tape (electrical tape is NOT good enough)
-* Double sided sticky tape
-* Double sided foam tape
+* Side cutters
 * Screwdrivers/tools
 * Digital Multimeter (seriously, they're cheap, I recommend on a budget the ANENG AN8008)
 * Soldering iron
@@ -102,9 +101,15 @@ _Solder the wires as per the picture_
 
 The Circuit Sword Lite requires that the Raspberry Pi Zero or Zero W be soldered onto the board using it's GPIO pins. The Pi must be soldered upside down, so that when complete you are able to see the bottom side of the Pi.
 
+_NOTE: If you buy the Pi Zero (W) **WITH a header** already soldered and attached, you can skip to step 4._
+
 The easiest way to complete this is to follow the steps below:
 
 1. With the Pi correct way up (so that you can see the USB/HDMI/SD/CPU/etc) place the GPIO headers in with the LONGER SIDE pins going into the holes. The effect we are going for is that the GPIO pins sticking UP from the CPU side of the Pi are as short as possible, so we do this by putting the LONGER side through the holes.
+
+NOTE: It would be a **very** good idea to snip the long pins shorter right now before you solder them to the board. Shorter pins are a LOT easier to solder, and also if you are snipping them AFTER soldering, it is very easy to scratch the surface of the PCB with the snips, causing cut traces.
+
+In the following images I had not cut them shorter, however you **really should** cut them shorter before continuing. Make sure the pins are all in line before soldering (with pliers you can push them into correct place if they have moved from the snipping).
 
 _Longer side pins into the pi_
 [[images/CSL/BUILD/4_header_place.jpg]]
