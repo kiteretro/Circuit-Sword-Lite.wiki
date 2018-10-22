@@ -101,7 +101,7 @@ _Solder the wires as per the picture_
 
 The Circuit Sword Lite requires that the Raspberry Pi Zero or Zero W be soldered onto the board using it's GPIO pins. The Pi must be soldered upside down, so that when complete you are able to see the bottom side of the Pi.
 
-_NOTE: If you buy the Pi Zero (W) **WITH a header** already soldered and attached, you can skip to step 4._
+_NOTE: If you buy the Pi Zero (W) **WITH a header** already soldered and attached, you can skip to step 4. However you should probably snip the pins shorter BEFORE soldering it to the board_
 
 The easiest way to complete this is to follow the steps below:
 
