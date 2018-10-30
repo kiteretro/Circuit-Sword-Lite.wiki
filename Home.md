@@ -1,5 +1,7 @@
 Welcome to the Circuit-Sword-Lite wiki! This wiki provides all documentation for the Circuit Sword Lite projects. If you have a product named something else (e.g. Super AIO, SAIO, Super All in One, etc) then this isn't the wiki for you. If you have a Circuit Sword Lite then keep reading!
 
+**Available to pre-order here: https://sudomod.com/forum/viewtopic.php?f=38&t=6884**
+
 _PRE-ORDER SIGN UP NOTIFICATION: https://goo.gl/forms/e97uUvPOfUxPWdz82_
 
 ![](https://i.imgur.com/ibdWkuw.png) Follow me on Instagram: http://instagram.com/kiteretro
