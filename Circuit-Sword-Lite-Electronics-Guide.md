@@ -213,3 +213,15 @@ The power switch board only needs the mode button soldering. Depending how you a
 * `BACKLIGHT-2` = Backlight adjustment brightness switch 2 (see table)
 
 [[images/CSL/CSL_SWITCHES.jpg]]
+
+## 7. Back buttons
+
+Included is a basic 'back button board' which is a double sided PCB with one side containing support for 2x buttons and the other for 4x buttons.
+
+Installation instructions are COMING SOON!
+
+Once you have chosen how to install the physical buttons, wiring them up is as simple as soldering the bare wires from the 'back board' up to the 'back button board'. The 'back board' has all the cables/wires labelled on the connector end, so read what it says in white text on the PCB and that will tell you the wires function.
+
+The buttons work by 'shorting to ground (GND)', so literally anything that can close a connection between the button wire and the ground wire will register as a button input. You can use the SAME ground for many buttons, you can even use ANY ground found on the PCBs as they are all common with each other.
+
+> Did you know that you can get the back button PCB files and order more copies by yourself? Check out the repository here: https://github.com/kiteretro/Circuit-Sword-PCBs/tree/master/CS_ORIGINAL_BACKBUTTONS_V1.0c
