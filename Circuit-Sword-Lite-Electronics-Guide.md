@@ -67,7 +67,7 @@ _Battery only and power button pressed_
 
 9. Connect up the LCD to the LCD connector, and using USB and/or battery (any combination), then hold the 'power button' on. The LCD should very briefly flash white and then likely hold this colour or show a dark grey. The important thing we are testing for there is that the backlight comes on. You may need to be in a darkened room to see it. If it is dim, you can use the config switches (seen at the bottom of this page or [here](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Configuration-Switch-Usage)) the make it brighter.
 
-With it on, you should leave it running for a few minutes to prove it is stable. Next to the "BL_OK" LED are a few chips and inductors, VERY carefully measure the temperature of these chips. If they are cool then all is well. In very rare cases the backlight can "flicker" rapidly and those chips can be BURNING hot (so be VERY careful when measuring the temperature). If either occur, please contact Kite immediately because the backlight chip is faulty.
+   With it on, you should leave it running for a few minutes to prove it is stable. Next to the "BL_OK" LED are a few chips and inductors, VERY carefully measure the temperature of these chips. If they are cool then all is well. In very rare cases the backlight can "flicker" rapidly and those chips can be BURNING hot (so be VERY careful when measuring the temperature). If either occur, please contact Kite immediately because the backlight chip is faulty.
 
 Providing all the steps above have been carried out carefully and the LEDs have been noted correctly, then your CS Lite passed: USB power input, charging, running from battery, running from USB input, LCD backlight.
 
