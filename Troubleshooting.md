@@ -20,11 +20,12 @@ network={
 ## Collecting the log file
 For most debug related to crashes, the /var/log/messages file is useful. This can be collected by doing:
 
-1. Plug in a USB keyboard
-2. Press `F4` (to quit emulationstation)
-3. Run the command `sudo cp /var/log/messages /boot/messages.txt`
-4. Power off
-5. Put SD in PC, and upload the `messages.txt` file you see there
+1. Change the little switch on the back to "EXT-USB-EN" to ON in order to enable the full sized USB port
+2. Plug in a USB keyboard
+3. Press `F4` (to quit emulationstation)
+4. Run the command `sudo cp /var/log/messages /boot/messages.txt`
+5. Power off
+6. Put SD in PC, and upload the `messages.txt` file you see there
 
 # LCD Troubleshooting
 This section contains everything to do with the LCD.
