@@ -10,9 +10,7 @@
 ## Software Setup
 * [Flashing software onto the Pi Zero/W](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Flashing-Software-onto-the-Pi-Zero)
 ## Hardware (PCBs)
-* [Circuit Sword Lite V1.3C](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-V1.3C)
+* [Circuit Sword Lite V1.x](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-V1.3C)
 ## Build Guides
-### Electronics Setup
+### Configuring Electronics
 * [Circuit Sword Lite Electronics Setup](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Circuit-Sword-Lite-Electronics-Guide)
-### Case Modding
-* [Original Guide (CSL)](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Original-Case-Mod-Guide)
