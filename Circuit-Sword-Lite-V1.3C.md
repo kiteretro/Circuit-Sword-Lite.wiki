@@ -14,12 +14,3 @@ _Power Switch Board_
 
 _Included Accessories_
 [[images/CSL/CSL_ACCS.jpg]]
-
-_Example Fitting_
-[[images/CSL/BUILD/20_complete_bottom_shell.jpg]]
-
-_SD and USB Charging Port_
-[[images/CSL/BUILD/20_complete_sd.jpg]]
-
-_Example Fitting Complete_
-[[images/CSL/BUILD/20_complete_top_shell.jpg]]
