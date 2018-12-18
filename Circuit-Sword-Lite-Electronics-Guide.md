@@ -220,8 +220,6 @@ The power switch board only needs the mode button soldering. Depending how you a
 
 Included is a basic 'back button board' which is a double sided PCB with one side containing support for 2x buttons and the other for 4x buttons.
 
-Installation instructions are COMING SOON!
-
 Once you have chosen how to install the physical buttons, wiring them up is as simple as soldering the bare wires from the 'back board' up to the 'back button board'. The 'back board' has all the cables/wires labelled on the connector end, so read what it says in white text on the PCB and that will tell you the wires function.
 
 The buttons work by 'shorting to ground (GND)', so literally anything that can close a connection between the button wire and the ground wire will register as a button input. You can use the SAME ground for many buttons, you can even use ANY ground found on the PCBs as they are all common with each other.
