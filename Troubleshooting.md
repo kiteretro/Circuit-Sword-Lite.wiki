@@ -22,7 +22,7 @@ For most debug related to crashes, the /var/log/messages file is useful. This ca
 
 1. Change the little switch on the back to "EXT-USB-EN" to ON in order to enable the full sized USB port
 2. Plug in a USB keyboard
-3. Press `F4` (to quit emulationstation)
+3. Press `F4` (to quit)
 4. Run the command `sudo cp /var/log/messages /boot/messages.txt`
 5. Power off
 6. Put SD in PC, and upload the `messages.txt` file you see there
