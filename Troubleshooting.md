@@ -46,4 +46,4 @@ This section contains everything to do with main power (e.g. won't turn ON).
 The external USB port is enabled by moving the switch "EXT-USB-EN" to ON (see [here](https://github.com/kiteretro/Circuit-Sword-Lite/wiki/Configuration-Switch-Usage) for details). The reason is that there is only 1x USB port on the Pi and the switch toggles it between the USB AUDIO chip, and the EXTERNAL USB port, meaning you can only choose one. By moving the switch, you will not get any audio until you move it back to the OFF position.
 
 # Software Troubleshooting
-This section contains everything to do with the software (e.g. retropie) and maybe some general advice on where to look for help.
+This section contains everything to do with the software and maybe some general advice on where to look for help.

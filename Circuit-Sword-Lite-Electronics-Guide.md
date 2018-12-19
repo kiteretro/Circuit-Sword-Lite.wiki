@@ -97,7 +97,7 @@ _Apply kapton tape to the selected areas_
 _Solder the wires as per the picture_
 [[images/CSL/BUILD/3_wire_solder.jpg]]
 
-9. (Optional) Boot the Pi WITHOUT connecting the 3pin cable to the CS Lite, with a known working piece of software (e.g. the STOCK retropie) and plug in a USB keyboard to the __Pi micro USB__ and check it still works. If it does not, you have a short and need to re-do the work. Repeat so that you can still use the on board micro USB port for devices. This proves you have no shorts on your soldering and is very likely to work.
+9. (Optional) Boot the Pi WITHOUT connecting the 3pin cable to the CS Lite, with a known working piece of software (e.g. the STOCK raspbian) and plug in a USB keyboard to the __Pi micro USB__ and check it still works. If it does not, you have a short and need to re-do the work. Repeat so that you can still use the on board micro USB port for devices. This proves you have no shorts on your soldering and is very likely to work.
 
 ## 3. Soldering the Pi GPIO pins
 
