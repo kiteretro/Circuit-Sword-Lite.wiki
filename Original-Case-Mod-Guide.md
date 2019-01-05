@@ -8,6 +8,3 @@ _Example Fitting_
 
 _SD and USB Charging Ports_
 [[images/CSL/BUILD/20_complete_sd.jpg]]
-
-_Example Fitting Front_
-[[images/CSL/BUILD/20_complete_top_shell.jpg]]
