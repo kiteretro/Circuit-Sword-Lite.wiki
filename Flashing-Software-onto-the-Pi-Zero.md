@@ -2,7 +2,7 @@
 If you are on Windows, the easiest way is to use Win32DiskImager (https://sourceforge.net/projects/win32diskimager/)
 
 1. Download and install
-2. Download the latest pre-made image (https://github.com/kiteretro/Circuit-Sword-Lite/releases)
+2. Download the latest image [here](https://github.com/kiteretro/Circuit-Sword-Lite/releases)
 3. Unzip so that you have a .img file
 4. Insert SD card into PC
 5. Open Win32DiskImager
