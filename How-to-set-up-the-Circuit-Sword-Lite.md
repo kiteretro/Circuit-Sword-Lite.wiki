@@ -32,7 +32,7 @@
 
 17. Plug in the battery then the Micro USB cable. Turn the backlight brightness up to “max” using the configuration switches
 
-18. Download the Circuit Sword Lite Software then use Win32 Disk Imager to write it to an SD card. Open the “config-cs.txt” file using "Notepad++" then change “#MODE=TESTER” to “MODE=TESTER”
+18. Download the [Circuit Sword Lite Software](https://github.com/kiteretro/Circuit-Sword-Lite) then use Win32 Disk Imager to write it to an SD card. Open the “config-cs.txt” file using "Notepad++" then change “#MODE=TESTER” to “MODE=TESTER”
 
 19. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
 
