@@ -1,10 +1,10 @@
-1. Plug a Micro USB cable into the Circuit Sword Lite and check that the “PG” LED comes on
+1. Plug a Micro USB cable into the Circuit Sword Lite and check that the "PG" LED comes on
 
-2. Hold down the “power” button and check that the status LEDs come on
+2. Hold down the "power" button and check that the status LEDs come on
 
 3. Unplug the Micro USB cable then plug in the battery (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT SWORD LITE)
 
-4. Hold down the “power” button and check that the status LEDs come on
+4. Hold down the "power" button and check that the status LEDs come on
 
 5. Plug in the Micro USB cable and check that the "CHRG" and "PG" LEDs come on
 
@@ -12,7 +12,7 @@
 
 7. Plug in the battery then the Micro USB cable. Turn the power switch "ON" and check that the status LEDs come on
 
-8. Turn the power switch “OFF” then plug in the LCD. Turn the power switch “ON” and wait for the backlight to come on
+8. Turn the power switch "OFF" then plug in the LCD. Turn the power switch "ON" and wait for the backlight to come on
 
 9. Trim the 3-pin cable to 60mm in length then strip the ends and tin them with solder
 
@@ -24,22 +24,22 @@
 
 13. Insert the Raspberry Pi Zero into the Circuit Sword Lite then solder the long pins starting with one pin in each corner keeping both boards parallel
 
-14. Plug in the 3-pin cable then the Micro USB cable. Hold down the “power” button and check that the status LEDs come on
+14. Plug in the 3-pin cable then the Micro USB cable. Hold down the "power" button and check that the status LEDs come on
 
 15. Cover the 40-pin header’s short pins using Kapton tape
 
 16. Plug in the Add-on board, power switch board and LCD. Check that the power switch is "OFF"
 
-17. Plug in the battery then the Micro USB cable. Turn the backlight brightness up to “max” using the configuration switches
+17. Plug in the battery then the Micro USB cable. Turn the backlight brightness up to "max" using the configuration switches
 
-18. Download the [Circuit Sword Lite Software](https://github.com/kiteretro/Circuit-Sword-Lite) then use Win32 Disk Imager to write it to an SD card. Open the “config-cs.txt” file using "Notepad++" then change “#MODE=TESTER” to “MODE=TESTER”
+18. Download the [Circuit Sword Lite Software](https://github.com/kiteretro/Circuit-Sword-Lite) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
 19. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
 
-20. Hold down the “mode” button and wait for the configuration menu to appear
+20. Hold down the "mode" button and wait for the configuration menu to appear
 
 21. Turn the power switch "OFF" and wait for the Circuit Sword Lite to shut down
 
-22. Solder the “mode” button to the power switch board then trim the pins
+22. Solder the "mode" button to the power switch board then trim the pins
 
 23. Solder the spacers to the Add-on board
