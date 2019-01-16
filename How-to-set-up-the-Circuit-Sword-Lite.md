@@ -43,6 +43,6 @@ _Click_ ⯈ _to expand_
 
 22. Turn the power switch "OFF" and wait for the Circuit Sword Lite to shut down
 
-23. Solder the "mode" button to the power switch board then trim the pins
+23. Solder an additional "mode" button to the power switch board then trim the pins
 
 24. Solder the spacers to the Add-on board
