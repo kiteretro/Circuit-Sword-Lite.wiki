@@ -25,7 +25,7 @@ _Click_ ⯈ _to expand_
 
 13. Insert the 40-pin header into the Raspberry Pi Zero long pins first then solder the long pins starting with one pin in each corner
 
-14. Insert the Raspberry Pi Zero into the Circuit Sword Lite then solder the long pins starting with one pin in each corner keeping both boards parallel
+14. Insert the Raspberry Pi Zero into the Circuit Sword Lite short pins first then solder the short pins starting with one pin in each corner keeping both boards parallel
 
 15. Plug in the 3-pin cable then the Micro USB cable. Hold down the "power" button and check that the status LEDs come on
 
