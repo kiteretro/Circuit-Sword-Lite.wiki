@@ -45,4 +45,4 @@ _Click_ ⯈ _to expand_
 
 23. Solder an additional "mode" button to the power switch board then trim the pins
 
-24. Solder the spacers to the Add-on board
+24. Solder the spacers to the Add-on board one on top of the other
