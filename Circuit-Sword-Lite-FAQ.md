@@ -31,7 +31,7 @@ network={
 Turn on the switch labelled below (NOTE: ENABLING THE USB PORT WILL DISABLE SOUND)
 
 ## How do I add more status LEDs?
-Use the solder pads labelled below
+Use the solder pads labelled below (circuit diagram provided)
 
 ## Can’t find the answer you’re looking for?
 Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
