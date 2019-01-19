@@ -28,10 +28,22 @@ network={
 4. Run the command `sudo reboot`
 
 ## How do I enable the USB port?
-Turn on the switch labelled below (NOTE: ENABLING THE USB PORT WILL DISABLE SOUND)
+<details>
+<summary>Turn on the switch labelled below (NOTE: ENABLING THE USB PORT WILL DISABLE SOUND)
+</summary>
+<br />
+[[images/CSL/FAQ_USBEXT.jpg]]
+<br />
+</details>
 
 ## How do I add more status LEDs?
-Use the solder pads labelled below (circuit diagram provided)
+<details>
+<summary>Use the solder pads labelled below (circuit diagram provided)
+</summary>
+<br />
+[[images/CSL/FAQ_LEDs.jpg]]
+<br />
+</details>
 
 ## Can’t find the answer you’re looking for?
 Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
