@@ -46,4 +46,4 @@ network={
 </details>
 
 ## Can’t find the answer you’re looking for?
-Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
+Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kiteretro.com
