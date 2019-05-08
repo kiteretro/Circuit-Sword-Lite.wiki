@@ -23,7 +23,14 @@ network={
 
 ## How do I hide the battery icon?
 1. Enable SSH and check that the Circuit Sword Lite is connected to Wi-Fi then log in to the Raspberry Pi Zero using SSH
-2. Open the file `/lib/systemd/system/cs-hud.service` by running the command `sudo nano /lib/systemd/system/cs-hud.service` then change `ExecStart=/home/pi/Circuit-Sword-Lite/cs-hud/cs-hud` to `ExecStart=/home/pi/Circuit-Sword-Lite/cs-hud/cs-hud -s`
+2. Open the file `/lib/systemd/system/cs-hud.service` by running the command `sudo nano /lib/systemd/system/cs-hud.service` then change
+
+```ExecStart=/home/pi/Circuit-Sword-Lite/cs-hud/cs-hud```
+
+to
+
+```ExecStart=/home/pi/Circuit-Sword-Lite/cs-hud/cs-hud -s```
+
 3. Press `CTRL` and `X` then press `ENTER` to save
 4. Run the command `sudo reboot`
 
